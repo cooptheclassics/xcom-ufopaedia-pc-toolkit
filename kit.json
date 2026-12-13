@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "xcom-ufopaedia-pc-toolkit",
+  "name": "X-COM: UFO Defense Co-op Kit",
+  "system": "PC",
+  "edition": "USA v1.0",
+  "mode": "2-8 players command soldiers",
+  "requirements": "X-COM: UFO Defense USA v1.0 ROM, PC emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/xcom-ufopaedia-pc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
